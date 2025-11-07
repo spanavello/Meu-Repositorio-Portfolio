@@ -1,0 +1,307 @@
+/* RESET E CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f2f5; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 960px; /* Largura para index.html */
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* NAVEGAÇÃO */
+.navbar {
+    background-color: #96e4e4; 
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+    color: #333; 
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 600; 
+    color: #3498db; 
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555; 
+    font-weight: 500;
+    margin-left: 25px;
+    padding: 5px 0; 
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #3498db; 
+    left: 0;
+    bottom: -5px;
+    transition: width 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+    color: #3498db;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* SEÇÃO DE PERFIL (INDEX.HTML) */
+.profile-section {
+    text-align: center;
+    padding: 60px 0;
+    margin-bottom: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+/* SEÇÃO DE PERFIL (INDEX.HTML) */
+.profile-section {
+    text-align: center;
+    padding: 60px 0;
+    margin-bottom: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* NOVO ESTILO: Para a imagem do seu perfil */
+.profile-section img { /* Aponta diretamente para a <img> dentro da seção de perfil */
+    width: 250px; /* Largura da imagem */
+    height: 250px; /* Altura da imagem */
+    object-fit: cover; /* Garante que a imagem preencha o círculo sem distorcer */
+    border-radius: 50%; /* Transforma a imagem em um círculo */
+    margin: 0 auto 20px; /* Centraliza e adiciona margem inferior */
+    border: 4px solid #3498db; /* Borda azul, como na imagem modelo */
+    box-shadow: 0 0 0 5px rgba(52, 152, 219, 0.3); /* Anel de sombra azul */
+}
+
+/* Opcional: Se você ainda tinha um .avatar no HTML, pode remover este estilo ou garantir que ele não conflite */
+/* .avatar {
+    display: none; // Ou comente este bloco se não for mais usado
+} */
+
+.profile-section h1 {
+    font-size: 3em;
+    margin: 10px 0;
+    color: #2c3e50; 
+}
+
+.profile-section h2 {
+    font-size: 1.5em;
+    color: #3498db; 
+    margin: 0 0 25px;
+    font-weight: 400;
+}
+
+.bio-summary {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 1.1em;
+    color: #555;
+}
+
+.contact-links a {
+    color: #3498db; 
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.contact-links a i {
+    color: #3498db; 
+    margin-right: 8px;
+    font-size: 1.2em;
+}
+
+.contact-links a:hover {
+    color: #2980b9;
+}
+
+/* CAIXAS DE CONTEÚDO (HABILIDADES, EXPERIÊNCIA, SOBRE MIM) */
+.content-box {
+    background-color: #ffffff; 
+    padding: 30px;
+    border-radius: 8px;
+    /* A LINHA QUE CRIA A SEPARAÇÃO ENTRE AS CAIXAS: */
+    margin-bottom: 20px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.content-box h3 {
+    font-size: 1.8em;
+    color: #2c3e50; 
+    border-bottom: 2px solid #ecf0f1; 
+    padding-bottom: 15px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.tag-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    background-color: #e0e6ed; 
+    color: #34495e; 
+    padding: 8px 15px;
+    border-radius: 20px; 
+    font-size: 0.9em;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.tag:hover {
+    background-color: #d0d7e0;
+}
+
+/* EXPERIÊNCIA */
+.job-entry {
+    border-left: 4px solid #3498db; 
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+.job-entry h4 {
+    margin: 0;
+    color: #3498db; 
+    font-size: 1.3em;
+}
+
+.job-entry .company {
+    color: #777;
+    font-size: 1em;
+    margin-bottom: 5px;
+}
+
+/* CALL TO ACTION */
+.call-to-action {
+    text-align: center;
+    margin-top: 40px;
+}
+.call-to-action a {
+    display: inline-block; 
+    background-color: #3498db; 
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 1.1em;
+    box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* --- ESTILOS ESPECÍFICOS PROJETOS.HTML --- */
+
+.container > h1 { 
+    text-align: center;
+    color: #2c3e50; 
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+/* MÉTRICAS DE PROJETOS */
+.metrics-summary {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background-color: #ecf0f1; 
+    color: #555; 
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.metric-value {
+    display: block;
+    font-size: 2.8em;
+    font-weight: 700;
+    color: #3498db; 
+    margin-bottom: 5px;
+}
+
+/* CARTÕES DE PROJETOS */
+.cartoes {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 25px; 
+    justify-content: center; 
+}
+
+.cartao {
+    background-color: #ffffff; 
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e0e6ed; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+    display: flex; 
+    flex-direction: column;
+}
+
+.cartao img {
+    width: 100%;
+    height: 180px; 
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.cartao h2 {
+    font-size: 1.5em;
+    color: #2c3e50; 
+    margin-bottom: 10px;
+    flex-grow: 1; 
+}
+
+.tag-group-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.tag-group-card .tag { 
+    background-color: #d4e3f4; 
+    color: #3498db;
+    padding: 6px 10px;
+    font-size: 0.85em;
+    border-radius: 15px;
+}
+
+.btn-detalhe {
+    display: block;
+    background-color: #3498db; 
+    color: rgb(245, 237, 237);
+    padding: 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    margin-top: auto; 
+}
+
